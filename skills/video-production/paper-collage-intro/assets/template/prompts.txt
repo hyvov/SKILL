@@ -1,0 +1,17 @@
+Images generated with the built-in image generation tool. Full raster artwork, not reference-video cutouts.
+
+background.png
+Create a richly detailed tactile editorial paper collage background for a children's English picture book title sequence. 16:9 full bleed orange vermilion gouache paper background. A large irregular torn white cotton-paper rectangle at slight jaunty angle centered filling 85% canvas, layered creased ivory paper sheets, visible torn fibres, cast shadows, paper thickness, subtle graphite marks. Left and right corners contain a few SMALL taped monochrome retro print photo cutouts of a telescope and a butterfly, a tiny mustard pennant hung on a string in top left, small paper star near bottom. Keep large central area of cream paper EMPTY for large text added later. Sophisticated handmade screenprinted educational TV title design. Very high quality tactile material detail, accurate overhead soft directional light. No text, no letters, no logos.
+
+funny.png
+Create a transparent PNG isolated title lettering collage reading exactly 'FUNNY STORY' in two separate lines, FUNNY above, STORY below. Children's editorial TV intro title. Each individual letter is printed on its OWN hand-cut irregular paper tile with realistic fibres, tactile grain and slight shadows, offset angles, mixed original bold display fonts. FUNNY letters in deep teal/orange cream-outlined ink over olive green graph paper and mustard square grid paper. STORY letters in VERY LARGE rough dry-brush near-black printed ink over individually torn ivory cotton paper pieces, with a small yellow star accent. Generous transparent empty margin around entire collage so no clipped edges. The complete title takes 80% of 16:9 canvas. No background at all, real alpha transparent, no other lettering. Detailed paper thickness, overprinted ink, visible screenprint imperfections, vintage educational cutout animation asset. Letters perfectly readable.
+
+lesson.png
+Create a transparent PNG isolated title collage reading exactly 'What Do You See?' in TWO lines, 'What Do' on the top and 'You See?' below. Every word printed on a separate torn cream or mustard or pale sage paper scrap. Rich large heavy dark brush-printed English lettering with subtle ink distress, tilted irregular paper pieces, real torn fibres, tape accents, cast shadow, tactile screenprinted magazine collage. A small telescope engraving cutout and butterfly engraving on the two opposite ends. Very readable black English letters, original professional playful children's educational TV title art. Entire collage centered with generous transparent empty margin on all sides, landscape 16:9, real alpha transparent. No other text, no logos, no background.
+
+rim.png
+A single isolated thick irregular oval ring made of torn white paper. Both center and outside are alpha transparent. Pronounced broad curled folded paper flaps, realistic creases, fibers and soft grey shadows. Landscape 16:9, no text.
+
+hanging.png
+Original warm-white crumpled paper English lesson title. Four colored torn-paper cards hanging from thin black strings with black pin dots, reading What Do You See? Olive, light blue, vermilion, golden yellow cards. Large rough printed letters. Small Funny Story at top left and Level 1 · Lesson 1 at bottom center.
+精修素材 letters.png 为五列两行独立完整字母纸片，顶部 F U N N Y，底部 S T O R Y，各块留透明间隔。signs.png 为黑底金字复古标牌「英语绘本趣学课」和黄色撕纸笔刷标语「读绘本，开口说英语」。wordcards.png 为四块独立的橄榄绿、浅蓝、橙红、金黄色纸卡 What / Do / You / See?，用于独立摇晃动画。均使用内置图像生成工具制作。

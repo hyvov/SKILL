@@ -1,0 +1,1 @@
+{"name":"paper-collage-intro-project","private":true,"type":"module","scripts":{"stills":"node build.mjs --stills","build":"node build.mjs"},"dependencies":{"playwright-core":"^1.63.0"}}

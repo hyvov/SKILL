@@ -1,0 +1,466 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 8.5,
+  "brand": "Funny Story",
+  "info": "Level 1 · Lesson 1",
+  "paperColor": "#f9f5ed",
+  "background": {
+    "file": "assets/background.png"
+  },
+  "paper": {
+    "file": "assets/hanging.png",
+    "crop": [
+      10,
+      145,
+      160,
+      175
+    ]
+  },
+  "motion": {
+    "flight": 0.19
+  },
+  "letters": [
+    {
+      "id": "letter-0-0",
+      "text": "F",
+      "file": "assets/letters.png",
+      "crop": [
+        0,
+        0,
+        350,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 450,
+      "y": 335,
+      "width": 320,
+      "angle": -4.297183463481174,
+      "start": 0.035
+    },
+    {
+      "id": "letter-0-1",
+      "text": "U",
+      "file": "assets/letters.png",
+      "crop": [
+        350,
+        0,
+        327,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 705,
+      "y": 335,
+      "width": 320,
+      "angle": 3.724225668350351,
+      "start": 0.1
+    },
+    {
+      "id": "letter-0-2",
+      "text": "N",
+      "file": "assets/letters.png",
+      "crop": [
+        677,
+        0,
+        326,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 960,
+      "y": 335,
+      "width": 320,
+      "angle": -2.5783100780887045,
+      "start": 0.165
+    },
+    {
+      "id": "letter-0-3",
+      "text": "N",
+      "file": "assets/letters.png",
+      "crop": [
+        1003,
+        0,
+        325,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 1215,
+      "y": 335,
+      "width": 320,
+      "angle": 4.297183463481174,
+      "start": 0.23
+    },
+    {
+      "id": "letter-0-4",
+      "text": "Y",
+      "file": "assets/letters.png",
+      "crop": [
+        1328,
+        0,
+        344,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 1470,
+      "y": 335,
+      "width": 320,
+      "angle": -3.724225668350351,
+      "start": 0.29500000000000004
+    },
+    {
+      "id": "letter-1-0",
+      "text": "S",
+      "file": "assets/letters.png",
+      "crop": [
+        0,
+        500,
+        350,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 450,
+      "y": 725,
+      "width": 320,
+      "angle": 3.2228875976108804,
+      "start": 0.43500000000000005
+    },
+    {
+      "id": "letter-1-1",
+      "text": "T",
+      "file": "assets/letters.png",
+      "crop": [
+        350,
+        500,
+        327,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 705,
+      "y": 725,
+      "width": 320,
+      "angle": -2.7931692512627633,
+      "start": 0.5
+    },
+    {
+      "id": "letter-1-2",
+      "text": "O",
+      "file": "assets/letters.png",
+      "crop": [
+        677,
+        500,
+        326,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 960,
+      "y": 725,
+      "width": 320,
+      "angle": 1.9337325585665286,
+      "start": 0.5650000000000001
+    },
+    {
+      "id": "letter-1-3",
+      "text": "R",
+      "file": "assets/letters.png",
+      "crop": [
+        1003,
+        500,
+        325,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 1215,
+      "y": 725,
+      "width": 320,
+      "angle": -3.2228875976108804,
+      "start": 0.63
+    },
+    {
+      "id": "letter-1-4",
+      "text": "Y",
+      "file": "assets/letters.png",
+      "crop": [
+        1328,
+        500,
+        344,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 1470,
+      "y": 725,
+      "width": 320,
+      "angle": 2.7931692512627633,
+      "start": 0.6950000000000001
+    }
+  ],
+  "labels": [
+    {
+      "id": "course-label",
+      "text": "英语绘本趣学课",
+      "file": "assets/signs.png",
+      "crop": [
+        0,
+        0,
+        1672,
+        505
+      ],
+      "cleanAlpha": true,
+      "x": 1460,
+      "y": 100,
+      "width": 560,
+      "angle": 1.4323944878270582,
+      "start": 0.72
+    },
+    {
+      "id": "slogan",
+      "text": "读绘本，开口说英语",
+      "file": "assets/signs.png",
+      "crop": [
+        0,
+        505,
+        1672,
+        436
+      ],
+      "cleanAlpha": true,
+      "x": 910,
+      "y": 980,
+      "width": 740,
+      "angle": -1.1459155902616465,
+      "start": 0.95
+    }
+  ],
+  "cards": [
+    {
+      "id": "word-0",
+      "text": "What",
+      "file": "assets/wordcards.png",
+      "crop": [
+        0,
+        300,
+        440,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 375,
+      "y": 520,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-1",
+      "text": "Do",
+      "file": "assets/wordcards.png",
+      "crop": [
+        440,
+        300,
+        377,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 765,
+      "y": 535,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-2",
+      "text": "You",
+      "file": "assets/wordcards.png",
+      "crop": [
+        817,
+        300,
+        420,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 1155,
+      "y": 525,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-3",
+      "text": "See?",
+      "file": "assets/wordcards.png",
+      "crop": [
+        1237,
+        300,
+        435,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 1545,
+      "y": 520,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    }
+  ],
+  "mobile": {
+    "anchor": [
+      960,
+      185
+    ],
+    "ink": "#242623",
+    "amplitude": 1.03,
+    "frequency": 2.8,
+    "lineWidth": 2.5,
+    "pinRadius": 9,
+    "stringSag": 90,
+    "brandFont": "bold 48px Georgia",
+    "brandPosition": [
+      85,
+      94
+    ],
+    "infoFont": "36px Georgia",
+    "infoPosition": [
+      960,
+      960
+    ]
+  },
+  "hole": {
+    "file": "assets/rim.png",
+    "start": 3.1,
+    "duration": 1.1,
+    "expand": 0.38,
+    "pause": 0.2,
+    "initialScale": 0.025,
+    "pauseScale": 1.025,
+    "finalScale": 4.325,
+    "center": [
+      960,
+      540
+    ]
+  },
+  "sound": {
+    "enabled": true,
+    "events": [
+      {
+        "time": 3.1,
+        "type": "paper",
+        "duration": 1.1,
+        "gain": 0.27
+      },
+      {
+        "time": 0.225,
+        "type": "tone",
+        "frequency": 523,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.29,
+        "type": "tone",
+        "frequency": 659,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.355,
+        "type": "tone",
+        "frequency": 784,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.42,
+        "type": "tone",
+        "frequency": 880,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.485,
+        "type": "tone",
+        "frequency": 1046,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.625,
+        "type": "tone",
+        "frequency": 523,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.69,
+        "type": "tone",
+        "frequency": 659,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.755,
+        "type": "tone",
+        "frequency": 784,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.82,
+        "type": "tone",
+        "frequency": 880,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 0.885,
+        "type": "tone",
+        "frequency": 1046,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 3.35,
+        "type": "tone",
+        "frequency": 784,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 3.7,
+        "type": "tone",
+        "frequency": 1046,
+        "duration": 0.24,
+        "gain": 0.065
+      },
+      {
+        "time": 4.15,
+        "type": "tone",
+        "frequency": 1318,
+        "duration": 0.24,
+        "gain": 0.065
+      }
+    ]
+  },
+  "reviewFrames": [
+    {
+      "name": "letters",
+      "time": 0.45
+    },
+    {
+      "name": "brand",
+      "time": 2.2
+    },
+    {
+      "name": "hole",
+      "time": 3.55
+    },
+    {
+      "name": "course",
+      "time": 6.4
+    },
+    {
+      "name": "sway",
+      "time": 6.9
+    }
+  ]
+}
