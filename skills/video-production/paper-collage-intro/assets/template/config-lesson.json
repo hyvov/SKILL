@@ -1,0 +1,419 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 5.4,
+  "brand": "Funny Story",
+  "info": "Level 1 · Lesson 1",
+  "paperColor": "#f9f5ed",
+  "background": {
+    "file": "assets/background.png"
+  },
+  "paper": {
+    "file": "assets/hanging.png",
+    "crop": [
+      10,
+      145,
+      160,
+      175
+    ]
+  },
+  "motion": {
+    "flight": 0.19,
+    "model": "spring",
+    "settle": 0.65,
+    "distance": 850
+  },
+  "letters": [
+    {
+      "id": "letter-0-0",
+      "text": "F",
+      "file": "assets/letters.png",
+      "crop": [
+        0,
+        0,
+        350,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 400,
+      "y": 320,
+      "width": 390,
+      "angle": -4.297183463481174,
+      "start": 0.12
+    },
+    {
+      "id": "letter-0-1",
+      "text": "U",
+      "file": "assets/letters.png",
+      "crop": [
+        350,
+        0,
+        327,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 680,
+      "y": 320,
+      "width": 390,
+      "angle": 3.724225668350351,
+      "start": 0.24
+    },
+    {
+      "id": "letter-0-2",
+      "text": "N",
+      "file": "assets/letters.png",
+      "crop": [
+        677,
+        0,
+        326,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 960,
+      "y": 320,
+      "width": 390,
+      "angle": -2.5783100780887045,
+      "start": 0.36
+    },
+    {
+      "id": "letter-0-3",
+      "text": "N",
+      "file": "assets/letters.png",
+      "crop": [
+        1003,
+        0,
+        325,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 1240,
+      "y": 320,
+      "width": 390,
+      "angle": 4.297183463481174,
+      "start": 0.48
+    },
+    {
+      "id": "letter-0-4",
+      "text": "Y",
+      "file": "assets/letters.png",
+      "crop": [
+        1328,
+        0,
+        344,
+        500
+      ],
+      "cleanAlpha": true,
+      "x": 1520,
+      "y": 320,
+      "width": 390,
+      "angle": -3.724225668350351,
+      "start": 0.6
+    },
+    {
+      "id": "letter-1-0",
+      "text": "S",
+      "file": "assets/letters.png",
+      "crop": [
+        0,
+        500,
+        350,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 480,
+      "y": 740,
+      "width": 320,
+      "angle": 3.2228875976108804,
+      "start": 0.74
+    },
+    {
+      "id": "letter-1-1",
+      "text": "T",
+      "file": "assets/letters.png",
+      "crop": [
+        350,
+        500,
+        327,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 720,
+      "y": 740,
+      "width": 320,
+      "angle": -2.7931692512627633,
+      "start": 0.86
+    },
+    {
+      "id": "letter-1-2",
+      "text": "O",
+      "file": "assets/letters.png",
+      "crop": [
+        677,
+        500,
+        326,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 960,
+      "y": 740,
+      "width": 320,
+      "angle": 1.9337325585665286,
+      "start": 0.98
+    },
+    {
+      "id": "letter-1-3",
+      "text": "R",
+      "file": "assets/letters.png",
+      "crop": [
+        1003,
+        500,
+        325,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 1200,
+      "y": 740,
+      "width": 320,
+      "angle": -3.2228875976108804,
+      "start": 1.1
+    },
+    {
+      "id": "letter-1-4",
+      "text": "Y",
+      "file": "assets/letters.png",
+      "crop": [
+        1328,
+        500,
+        344,
+        441
+      ],
+      "cleanAlpha": true,
+      "x": 1440,
+      "y": 740,
+      "width": 320,
+      "angle": 2.7931692512627633,
+      "start": 1.22
+    }
+  ],
+  "labels": [
+    {
+      "id": "course-label",
+      "text": "英语绘本趣学课",
+      "file": "assets/signs.png",
+      "crop": [
+        0,
+        0,
+        1671,
+        505
+      ],
+      "cleanAlpha": true,
+      "x": 1460,
+      "y": 100,
+      "width": 560,
+      "angle": 1.4323944878270582,
+      "start": 0.9
+    },
+    {
+      "id": "slogan",
+      "text": "读绘本，开口说英语",
+      "file": "assets/signs.png",
+      "crop": [
+        0,
+        505,
+        1671,
+        436
+      ],
+      "cleanAlpha": true,
+      "x": 910,
+      "y": 980,
+      "width": 740,
+      "angle": -1.1459155902616465,
+      "start": 1.5
+    }
+  ],
+  "cards": [
+    {
+      "id": "word-0",
+      "text": "What",
+      "file": "assets/wordcards.png",
+      "crop": [
+        0,
+        300,
+        440,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 375,
+      "y": 520,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-1",
+      "text": "Do",
+      "file": "assets/wordcards.png",
+      "crop": [
+        440,
+        300,
+        377,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 765,
+      "y": 535,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-2",
+      "text": "You",
+      "file": "assets/wordcards.png",
+      "crop": [
+        817,
+        300,
+        420,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 1155,
+      "y": 525,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    },
+    {
+      "id": "word-3",
+      "text": "See?",
+      "file": "assets/wordcards.png",
+      "crop": [
+        1237,
+        300,
+        435,
+        410
+      ],
+      "cleanAlpha": true,
+      "x": 1545,
+      "y": 520,
+      "width": 365,
+      "angle": 0,
+      "topPin": 0.12,
+      "bottomPin": 0.82
+    }
+  ],
+  "mobile": {
+    "anchor": [
+      960,
+      185
+    ],
+    "ink": "#242623",
+    "amplitude": 1.03,
+    "frequency": 2.8,
+    "lineWidth": 2.5,
+    "pinRadius": 9,
+    "stringSag": 90,
+    "brandFont": "bold 48px \"Comic Sans MS\", \"Comic Neue\", sans-serif",
+    "brandPosition": [
+      85,
+      94
+    ],
+    "infoFont": "36px \"Comic Sans MS\", \"Comic Neue\", sans-serif",
+    "infoPosition": [
+      960,
+      960
+    ],
+    "hideBrandText": true,
+    "stamps": [
+      {
+        "id": "brand-stamp",
+        "file": "assets/brand.png",
+        "trim": true,
+        "x": 65,
+        "y": 32,
+        "width": 520
+      }
+    ],
+    "cues": [
+      {
+        "id": "word-0",
+        "start": 0.628,
+        "peak": 0.71,
+        "end": 0.86,
+        "amount": 0.12
+      },
+      {
+        "id": "word-1",
+        "start": 0.836,
+        "peak": 0.91,
+        "end": 1.0,
+        "amount": 0.12
+      },
+      {
+        "id": "word-2",
+        "start": 0.98,
+        "peak": 1.055,
+        "end": 1.17,
+        "amount": 0.12
+      },
+      {
+        "id": "word-3",
+        "start": 1.14,
+        "peak": 1.32,
+        "end": 1.69,
+        "amount": 0.12
+      }
+    ]
+  },
+  "hole": {
+    "file": "assets/rim.png",
+    "start": 3.1,
+    "duration": 1.1,
+    "expand": 0.38,
+    "pause": 0.2,
+    "initialScale": 0.025,
+    "pauseScale": 1.025,
+    "finalScale": 4.325,
+    "center": [
+      960,
+      540
+    ]
+  },
+  "sound": {
+    "enabled": true,
+    "events": [],
+    "voice": {
+      "file": "",
+      "offset": 0.5,
+      "effectsBelowVoiceDb": 25
+    }
+  },
+  "reviewFrames": [
+    {
+      "name": "word-1",
+      "time": 0.71
+    },
+    {
+      "name": "word-2",
+      "time": 0.91
+    },
+    {
+      "name": "word-3",
+      "time": 1.055
+    },
+    {
+      "name": "word-4",
+      "time": 1.32
+    },
+    {
+      "name": "course",
+      "time": 2.4
+    }
+  ],
+  "mode": "lesson",
+  "outputName": "lesson.mp4"
+}

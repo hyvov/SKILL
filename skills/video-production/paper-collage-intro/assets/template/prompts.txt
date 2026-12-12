@@ -15,3 +15,6 @@ A single isolated thick irregular oval ring made of torn white paper. Both cente
 hanging.png
 Original warm-white crumpled paper English lesson title. Four colored torn-paper cards hanging from thin black strings with black pin dots, reading What Do You See? Olive, light blue, vermilion, golden yellow cards. Large rough printed letters. Small Funny Story at top left and Level 1 · Lesson 1 at bottom center.
 精修素材 letters.png 为五列两行独立完整字母纸片，顶部 F U N N Y，底部 S T O R Y，各块留透明间隔。signs.png 为黑底金字复古标牌「英语绘本趣学课」和黄色撕纸笔刷标语「读绘本，开口说英语」。wordcards.png 为四块独立的橄榄绿、浅蓝、橙红、金黄色纸卡 What / Do / You / See?，用于独立摇晃动画。均使用内置图像生成工具制作。
+
+Updated signs: preserve black-gold bordered sign and mustard strip, exact Chinese text, change sharp calligraphy to rounded plump friendly handwritten Chinese.
+Brand stamp: isolate layered open paper book with hills and sun, orange rounded Funny Story lettering and three orange rays on transparent background; no page rectangle or ABC.

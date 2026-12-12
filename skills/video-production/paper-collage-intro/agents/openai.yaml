@@ -1,4 +1,4 @@
 interface:
   display_name: "纸片拼贴课程片头"
-  short_description: "生成真实纸质素材，制作完整字母落下、破纸转场和彩纸吊牌轻摆片头"
+  short_description: "纸片拼贴片头、配音逐词放大标题与独立品牌片段，附可运行模板和示例图"
   default_prompt: "使用 $paper-collage-intro，参考我提供的视频制作一个有纸张质感的课程片头。"
